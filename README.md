@@ -70,3 +70,8 @@ Project documentation and maintainer profile: **Mohammed Ghaleb Alaosimi**.
 - [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
 - [Instagram](https://www.instagram.com/q_v94/)
 - [TikTok](https://www.tiktok.com/@m.gh.al.2006)
+
+
+## Technical research
+
+- [Fourteen-axis technical and research study](docs/research/PROJECT_STUDY.md)
