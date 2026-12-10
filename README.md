@@ -56,3 +56,16 @@ See [docs/architecture/BASELINE.md](docs/architecture/BASELINE.md) for the initi
 ## License and attribution
 
 This repository may contain components under different licenses. Their upstream LICENSE files, copyright notices, and attribution requirements must be preserved. Do not assume that the entire repository is covered by one license until the component and distribution model has been reviewed.
+
+## M.GH.AL Technology Ecosystem
+
+**Part of the M.GH.AL Technology Ecosystem**  
+Project documentation and maintainer profile: **Mohammed Ghaleb Alaosimi**.
+
+- [Portfolio](https://mghalaosimi-web.vercel.app)
+- [GitHub](https://github.com/mghalaosimi-web)
+- [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
+- [ORCID](https://orcid.org/0009-0000-6007-3170)
+- [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
+- [Instagram](https://www.instagram.com/q_v94/)
+- [TikTok](https://www.tiktok.com/@m.gh.al.2006)
