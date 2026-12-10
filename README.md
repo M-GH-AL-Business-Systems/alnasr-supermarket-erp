@@ -36,14 +36,15 @@ This is an engineering baseline under verification, not a declaration that every
 5. Never silently discard queued offline sales; use idempotent synchronization, conflict review, and audit trails.
 6. No production secrets, customer data, credentials, or database dumps belong in this repository.
 
-## Repository status
+## Product status and repository evidence
 
-**Status: Foundation evaluation / not production-ready.**
+**Owner-confirmed product lifecycle status: completed.**
 
-- Repository initialized.
-- ERPNext v16 and POS candidates are being checked for compatibility and operational fit.
-- No live store data or production credentials are stored here.
-- Installation, offline recovery, LAN multi-terminal synchronization, mobile behavior, barcode hardware, thermal printing, and accounting flows require integration tests before release.
+The status above is the project owner's classification of the AL-NASR product. It must not be reduced to "demo" or "prototype" based only on the repository snapshot.
+
+**Repository evidence boundary:** the current `main` branch contains the README, ignore rules, and architecture baseline/import-status documentation; it does not contain the full ERPNext/X POS application source or a deployed AL-NASR custom app. The documentation describes the intended platform baseline and records upstream integration work that was not imported into this repository at the time of that review. Therefore, this repository snapshot alone cannot independently demonstrate the completed product's runtime features, test results, or deployment configuration.
+
+The product may be complete in its actual delivery context, as confirmed by its owner; implementation-level evidence and any separate delivery repository or deployment reference should be linked when available. No feature, installation, offline recovery, LAN synchronization, hardware compatibility, or accounting result is inferred from the documentation alone.
 
 ## Upstream references
 
